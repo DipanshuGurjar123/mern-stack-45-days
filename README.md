@@ -13,9 +13,37 @@ Answer - No, javascript is not a programming language it is a run time environme
 3. Why do we use Node.js?
 
 Answer - 
-1. To create backend servers.
-2. To build REST APIs.
-3. To connect applications with databases like MongoDB.
-4. To handle user authentication.
-5. To manage files and folders.
-6. To handle multiple requests efficiently.
+- To create backend servers.
+- To build REST APIs.
+- To connect applications with databases like MongoDB.
+- To handle user authentication.
+- To manage files and folders.
+- To handle multiple requests efficiently.
+
+
+4. How does Node.js work?
+
+Answer - Node.js mainly uses:
+- V8 Engine: Executes JavaScript code.
+- Event Loop: Helps handle asynchronous operations.
+- Libuv: Handles asynchronous I/O and provides the event loop and thread pool.
+
+5. What is the difference between JavaScript and Node.js?
+
+Answer - JavaScript      	        Node.js
+    Programming language	   Runtime environment
+    Runs in browsers	       Runs outside browsers
+    Handles frontend logic	   Commonly used for backend
+    Browser APIs available	   File system and server APIs available
+
+6. Why do we use Node.js?
+
+Answer - 
+Node.js is used for backend development because it allows developers to execute JavaScript outside the browser. It provides an event-driven, non-blocking I/O architecture, which makes it efficient for handling multiple concurrent requests. It is commonly used for building REST APIs, web servers and real-time applications.
+
+- Backend Development: To write server-side code using JavaScript.
+- API Development: To create REST APIs that connect frontend and backend.
+- Database Connectivity: To connect applications with databases like MongoDB.
+- Asynchronous Operations: To handle multiple requests efficiently without blocking the main execution flow.
+- File Handling: To read, write and manage files.
+- Real-time Applications: To build chat applications, live notifications and messaging systems using Socket.IO.
