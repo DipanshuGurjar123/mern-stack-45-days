@@ -47,3 +47,41 @@ Node.js is used for backend development because it allows developers to execute 
 - Asynchronous Operations: To handle multiple requests efficiently without blocking the main execution flow.
 - File Handling: To read, write and manage files.
 - Real-time Applications: To build chat applications, live notifications and messaging systems using Socket.IO.
+
+
+Day 02 - Backend
+
+1. What is Modules?
+Answer - Modules in Node.js are reusable blocks of code that help us organize our application into separate files.
+
+Instead of writing all code in one file, we divide it into multiple files (modules) and use them wherever required.
+
+2. Why do we use modules?
+Answer -
+- Code Reusability: We can use the same code in multiple files.
+- Code Organization: Keeps code clean and organized.
+- Maintainability: Makes debugging and updating easier.
+- Separation of Concerns: Different files handle different tasks.
+
+
+3. Types of Modules in Node.js
+There are mainly three types:
+
+- Built-in Modules -
+
+These modules are already provided by Node.js.
+
+- Local Modules -
+
+Modules that we create ourselves in our project.
+
+
+4. What is require()?
+Answer - 
+require() is a built-in function in Node.js used to import modules using the CommonJS module system. It allows us to access functions, objects and variables exported from other modules, making code reusable and organized.
+
+5. Why do we use require()?
+- To import built-in modules.
+- To import our own local modules.
+- To import third-party packages.
+- To reuse code from different files.
