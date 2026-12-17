@@ -180,3 +180,47 @@ Using:
 - Callbacks
 - Promises
 - Async/Await
+
+
+// Day-4 //
+
+1. What is the Path module?
+Answer- The path module is a built-in module in Node.js that is used to work with file and directory paths.
+
+It provides different methods to create, join, resolve, and extract information from file paths.
+
+It also helps us handle file paths correctly on different operating systems like Windows, Linux, and macOS.
+
+We don't need to install it separately because it comes built-in with Node.js.
+
+
+2. Why do we use the path module?
+Answer- Yes, it is a built-in module, so we don't need to install it separately.
+
+
+3. Difference between path.join() and path.resolve()?
+Answer- Both path.join() and path.resolve() are methods of the Node.js path module used to work with file paths.
+
+The main difference is that path.join() joins multiple path segments into a single normalized path, whereas path.resolve() creates an absolute path.
+
+  1. path.join()
+- Joins multiple path segments.
+- Removes unnecessary . and .. segments.
+- Does not necessarily return an absolute path.
+
+  2. path.resolve()
+- Converts a sequence of path segments into an absolute path.
+- Resolves relative paths from the current working directory.
+- Processes paths from right to left until it finds an absolute path.
+
+
+4. What is the OS module?
+Answer- The os module stands for Operating System. It is a built-in module in Node.js that allows us to get information about the computer's operating system and hardware.
+
+Using the os module, we can get information like operating system name, CPU details, total memory, free memory, hostname, and system uptime.
+
+We don't need to install it separately because it comes built-in with Node.js.
+
+
+5. Why do we use the OS module?
+Answer- We use it to get system information and understand the environment in which our Node.js application is running.
