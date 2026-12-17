@@ -85,3 +85,98 @@ require() is a built-in function in Node.js used to import modules using the Com
 - To import our own local modules.
 - To import third-party packages.
 - To reuse code from different files.
+
+
+// Day-3 //
+
+1. What is the fs module?
+
+Answer- The fs module stands for File System. It is a built-in module in Node.js that allows us to work with files and directories on our computer.
+
+The fs module allows Node.js to interact with the file system, such as reading, writing, updating, and deleting files.
+
+Using the fs module, we can perform different file operations, such as:
+- Creating files.
+- Reading files.
+- Writing data into files.
+- Updating existing files.
+- Deleting files.
+- Creating and deleting directories.
+We don't need to install the fs module separately because it comes built-in with Node.js.
+
+
+2. How do you import the fs module?
+Answer - const fs = require("fs");
+
+3. Is fs a built-in module?
+Answer - Yes, fs is a built-in Node.js module, so we don't need to install it using npm.
+
+4. What are the two commonly used ways to work with fs?
+Answer - 
+- fs – Callback-based and synchronous methods.
+- fs/promises – Promise-based methods that work with async/await.
+
+
+5. Difference between readFile() and readFileSync()?
+Answer -
+Both readFile() and readFileSync() are methods of the Node.js fs module used to read data from files.
+
+The main difference is that readFile() is asynchronous, whereas readFileSync() is synchronous.
+   1. readFile():
+   - It reads a file asynchronously.
+   - It does not block the execution of other code while reading the file.
+   - It uses a callback function to handle the result.
+   2. readFileSync():
+   - It reads a file synchronously.
+   - It blocks further code execution until the file is completely read.
+   - It returns the file content directly.
+
+
+6. Can we use async/await with file operations?
+Answer- Yes, We can use the fs/promises module.
+
+    <!-- const fs = require("fs/promises");
+
+    async function readData() {
+    const data = await fs.readFile("test.txt", "utf-8");
+    console.log(data);
+    }
+
+    readData(); -->
+
+
+
+7. Differnce between writeFile() and appendFile()? 
+Answer- Both writeFile() and appendFile() are methods of the Node.js fs module used to write data into files.
+
+The main difference is that writeFile() overwrites the existing file content, whereas appendFile() adds new data at the end of the existing file without removing the previous content.
+
+   1. writeFile():
+   - It writes data into a file.
+   - If the file already contains data, it replaces the existing content.
+   - If the file does not exist, it creates a new file.
+   2. appendFile():
+   - It adds new data at the end of an existing file.
+   - It does not remove the previous content.
+   - If the file does not exist, it creates a new file.
+
+
+
+8. What is asynchronous programming?
+Answer- Asynchronous programming is a way of writing code where a program does not have to wait for one task to finish before executing the next task.
+
+Asynchronous programming allows us to execute multiple operations efficiently without waiting for each task to complete.
+
+It allows Node.js to perform time-consuming operations like reading files, database operations, and API calls without blocking other code.
+
+This makes applications faster and more efficient.
+
+9. Why do we use asynchronous programming?
+Answer- To perform time-consuming tasks without blocking the execution of other code.
+
+10. How can we handle asynchronous operations in JavaScript?
+Answer- 
+Using:
+- Callbacks
+- Promises
+- Async/Await
