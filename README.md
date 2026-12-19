@@ -224,3 +224,54 @@ We don't need to install it separately because it comes built-in with Node.js.
 
 5. Why do we use the OS module?
 Answer- We use it to get system information and understand the environment in which our Node.js application is running.
+
+
+
+// Day-5-HTTP //
+
+1. What is the HTTP module in Node.js?
+Answer- The HTTP module is a built-in module in Node.js that allows us to create HTTP servers and handle HTTP requests and responses.
+
+Using this module, we can create a server, receive requests from clients (like browsers), and send responses back to them.
+
+It supports methods like GET, POST, PUT, and DELETE.
+
+
+2. What is the difference between HTTP and HTTPS?
+Answer- HTTP stands for HyperText Transfer Protocol, while HTTPS stands for HyperText Transfer Protocol Secure.
+
+Both are used for communication between a client and a server, but HTTPS provides an additional layer of security using SSL/TLS encryption.
+
+HTTP	                                        HTTPS
+Not encrypted    	                       Encrypted using TLS
+Less secure	                                 More secure
+Usually uses port 80	                  Usually uses port 443
+Data can be intercepted more easily     Protects data during transmission
+
+
+3. What is the difference between req and res?
+Answer- In Node.js, req and res are objects used to handle HTTP communication.
+- req stands for Request. It contains information sent by the client to the server.
+- res stands for Response. It is used by the server to send data back to the client.
+
+
+4. What are HTTP methods?
+Answer- HTTP methods define what action a client wants to perform on a server or a resource.
+
+The most commonly used HTTP methods are:
+Method	Purpose :-
+GET 	-  To retrieve data
+POST	-  To create new data
+PUT	  -  To replace existing data
+PATCH	-  To partially update data
+DELETE - To delete data
+
+
+5. What does server.listen() do?
+Answer- server.listen() is a method in Node.js used to start an HTTP server and make it listen for incoming client requests on a specific port.
+
+It takes a port number as an argument. We can also provide a callback function that executes when the server starts successfully.
+
+
+6. What is a port?
+Answer- A port is a communication endpoint that helps the operating system direct network traffic to the correct application.
